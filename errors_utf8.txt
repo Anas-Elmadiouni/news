@@ -1,0 +1,13 @@
+﻿components/BreakingNews.tsx(29,20): error TS2554: Expected 1 arguments, but got 0.
+components/BreakingNews.tsx(44,7): error TS2322: Type 'number' is not assignable to type 'Timeout'.
+components/NewsDetailUnified.tsx(14,33): error TS2339: Property 'url' does not exist on type 'UnifiedArticle'.
+components/NewsDetailUnified.tsx(20,57): error TS2339: Property 'url' does not exist on type 'UnifiedArticle'.
+components/TabBar.tsx(80,13): error TS2322: Type 'string | ((props: { focused: boolean; color: string; position: LabelPosition; children: string; }) => ReactNode)' is not assignable to type 'string'.
+  Type '(props: { focused: boolean; color: string; position: LabelPosition; children: string; }) => ReactNode' is not assignable to type 'string'.
+components/TabBarButton.tsx(45,7): error TS2322: Type 'Function' is not assignable to type '(event: GestureResponderEvent) => void'.
+  Type 'Function' provides no match for the signature '(event: GestureResponderEvent): void'.
+components/TabBarButton.tsx(46,7): error TS2322: Type 'Function' is not assignable to type '(event: GestureResponderEvent) => void'.
+  Type 'Function' provides no match for the signature '(event: GestureResponderEvent): void'.
+components/TabBarButton.tsx(49,8): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{ index: ({ color, focused }: { color: string; focused: boolean; }) => Element; discover: ({ color, focused }: { color: string; focused: boolean; }) => Element; saved: ({ color, focused }: { color: string; focused: boolean; }) => Element; settings: ({ color, focused }: { ...; }) => Element; }'.
+  No index signature with a parameter of type 'string' was found on type '{ index: ({ color, focused }: { color: string; focused: boolean; }) => Element; discover: ({ color, focused }: { color: string; focused: boolean; }) => Element; saved: ({ color, focused }: { color: string; focused: boolean; }) => Element; settings: ({ color, focused }: { ...; }) => Element; }'.
+utils/api.ts(54,37): error TS7006: Parameter 'category' implicitly has an 'any' type.
